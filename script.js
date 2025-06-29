@@ -48,5 +48,5 @@ document.querySelector("#pbottom")
         getNewHit();
         makeBubble();
     }
-})
+});
 
