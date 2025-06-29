@@ -1,0 +1,118 @@
+@font-face {
+    font-family: 'font1';
+    src: url("fonts/gilroy-bold/Gilroy-Light.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+* {
+    font-family: "font1";
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+
+#main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    /* background-color: #7061d6; */
+    background: linear-gradient(109.2deg , #4d0b1a , #9795EF);
+    
+}
+#panel{
+    overflow: hidden;
+    height: 85%;
+    width: 85%;
+    background-color: white;
+    border-radius: 20px;
+}
+#ptop{
+    padding: 0px 30%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    width: 100%;
+    background: linear-gradient(219.3deg, rgb(149, 0, 199) 4.7%, rgb(130, 0, 226) 22.9%, rgb(95, 0, 199) 43.2%, rgb(70, 0, 199) 63.9%, rgb(5, 0, 199) 85.1%, rgb(0, 95, 199) 106.8%);
+}
+
+.elem{
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    /* background-color: red; */
+}
+.elem h2{
+    color: white;
+    font-size: 25px;
+    font-weight: 900;
+}
+.box{
+    /* width: 50px; */
+    /* height: 10px; */
+    color: black;
+    font-weight: 700;
+    font-size: 25px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+#pbottom{
+    background: linear-gradient(to top, #7028e4 0%, #e5b2ca 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    height: calc(100% - 100px);
+}
+
+.bubble{
+    cursor: pointer;
+    color: white;
+    font-size: 23px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(to top, rgb(115, 109, 221) 0%, rgb(10, 10, 214) 35%, rgba(0,212,255,1) 100%);
+    transition: background 0.5s ease
+}
+.bubble:hover{
+    animation: colorChange 12s infinite;
+}
+@keyframes colorChange {
+    0% {
+        background: linear-gradient(45deg, #ffff00, #00ff00);
+    }
+    16.67% {
+        background: linear-gradient(45deg, #00ff00, #0099ff);
+    }
+    33.33% {
+        background: linear-gradient(45deg, #0099ff, #001aff);
+    }
+    50% {
+        background: linear-gradient(45deg, #001aff, #a200ff);
+    }
+    66.67% {
+        background: linear-gradient(45deg, #a200ff, #ff0055);
+    }
+    83.33% {
+        background: linear-gradient(45deg, #ff0055, #ff0000);
+    }
+    100% {
+        background: linear-gradient(45deg, #ff0000, #ffff00);
+    }
+}
